@@ -1,0 +1,38 @@
+---
+title: "Synthetic Retail Sales – Script Documentation"
+output: html_document
+---
+
+AI Assistance Declaration: I used ChatGPT (GPT-6.2, November 29, 2026) for documentation drafting and layout suggestions. Prompts used: see Appendix.md. Manual verification and any calculations are pending student completion. I am responsible for the accuracy and originality of this work.
+
+**Student:** Karima Shaik  
+**Student ID:** 664431623  
+**Date:** November 29, 2026  
+**Course:** BDA400 – Assignment 1
+
+# Purpose
+Document the planned `sales_analysis.R` script, which will summarize synthetic retail transactions by category.
+
+## Inputs
+| Field | Meaning |
+|---|---|
+| category | Synthetic product category |
+| quantity | Number of units |
+| unit_price | Price per unit |
+
+## Processing workflow
+1. Import the synthetic CSV.
+2. Inspect field types and missing values.
+3. Derive transaction sales and summarize by category using student-written R code.
+4. Compare the output with independent spreadsheet calculations.
+
+## Code chunk
+```{r analysis, eval=FALSE}
+# Paste your independently written script here.
+```
+
+## Outputs
+Expected output: a category-level summary table. Actual results must be added after running the script.
+
+## Validation
+Record the RStudio knit result, spreadsheet comparison and spot-check here after completing them.
